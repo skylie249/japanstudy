@@ -1,0 +1,1082 @@
+[
+  {
+    "id": "airport-1",
+    "situationId": "airport",
+    "speaker": "me",
+    "japanese": "入国審査はどこですか？",
+    "furigana": "にゅうこくしんさはどこですか？",
+    "korean": "입국 심사장은 어디인가요?",
+    "note": "입국 심사 대기 줄을 찾을 때 사용합니다."
+  },
+  {
+    "id": "airport-2",
+    "situationId": "airport",
+    "speaker": "them",
+    "japanese": "パスポートと入国カードをお願いします。",
+    "furigana": "ぱすぽーととにゅうこくかーどをおねがいします。",
+    "korean": "여권과 입국 신고서를 보여주세요.",
+    "note": "입국 심사대 직원이 서류를 요구할 때 하는 말입니다."
+  },
+  {
+    "id": "airport-3",
+    "situationId": "airport",
+    "speaker": "me",
+    "japanese": "観光で来ました。",
+    "furigana": "かんこうできました。",
+    "korean": "관광 목적으로 왔습니다.",
+    "note": "방문 목적을 물어볼 때 답변으로 사용합니다."
+  },
+  {
+    "id": "airport-4",
+    "situationId": "airport",
+    "speaker": "them",
+    "japanese": "何日間滞在しますか？",
+    "furigana": "なんにちかんたいざいしますか？",
+    "korean": "며칠 동안 체류하실 예정인가요?",
+    "note": "심사관이 체류 기간을 물어볼 때 사용합니다."
+  },
+  {
+    "id": "airport-5",
+    "situationId": "airport",
+    "speaker": "me",
+    "japanese": "3泊4日です。",
+    "furigana": "さんぱくよっかです。",
+    "korean": "3박 4일입니다.",
+    "note": "체류 기간을 답변할 때 사용합니다."
+  },
+  {
+    "id": "airport-6",
+    "situationId": "airport",
+    "speaker": "them",
+    "japanese": "指紋を採取します。こちらに指を置いてください。",
+    "furigana": "しもんをさいしゅします。こちらにゆびをおいてください。",
+    "korean": "지문을 채취하겠습니다. 여기에 손가락을 올려주세요.",
+    "note": "입국 심사 시 지문 등록 절차를 안내할 때 듣는 말입니다."
+  },
+  {
+    "id": "airport-7",
+    "situationId": "airport",
+    "speaker": "me",
+    "japanese": "荷物受け取り所はどこですか？",
+    "furigana": "にもつうけとりじょはどこですか？",
+    "korean": "수하물 수취대는 어디인가요?",
+    "note": "심사를 마친 후 짐을 찾으러 갈 때 묻는 말입니다."
+  },
+  {
+    "id": "airport-8",
+    "situationId": "airport",
+    "speaker": "them",
+    "japanese": "お荷物はこちらのターンテーブルから出てきます。",
+    "furigana": "おにもつはこちらのたーんてーぶるからでてきます。",
+    "korean": "짐은 이쪽 회전판에서 나옵니다.",
+    "note": "공항 직원이 짐을 찾는 곳을 안내해 줄 때 듣는 말입니다."
+  },
+  {
+    "id": "airport-9",
+    "situationId": "airport",
+    "speaker": "me",
+    "japanese": "税関申告書はどこで書きますか？",
+    "furigana": "ぜいかんしんこくしょはどこでかきますか？",
+    "korean": "세관 신고서는 어디에서 작성하나요?",
+    "note": "종이 서류 작성이 필요할 때 질문할 수 있습니다."
+  },
+  {
+    "id": "airport-10",
+    "situationId": "airport",
+    "speaker": "them",
+    "japanese": "何か申告するものはありますか？",
+    "furigana": "なにかしんこくするものありますか？",
+    "korean": "신고할 물건이 있습니까?",
+    "note": "세관 직원이 신고 물품 유무를 확인할 때 듣는 말입니다."
+  },
+  {
+    "id": "airport-11",
+    "situationId": "airport",
+    "speaker": "me",
+    "japanese": "申告するものはありません。",
+    "furigana": "しんこくするものはありません。",
+    "korean": "신고할 물건은 없습니다.",
+    "note": "신고할 물건이 없음을 명확히 밝힐 때 사용합니다."
+  },
+  {
+    "id": "airport-12",
+    "situationId": "airport",
+    "speaker": "me",
+    "japanese": "京成スカイライナーの乗り場はどこですか？",
+    "furigana": "けいせいすかいらいなーののりばはどこですか？",
+    "korean": "게이세이 스카이라이너 타는 곳은 어디인가요?",
+    "note": "나리타 공항에서 시내로 나가는 열차 위치를 물을 때 사용합니다."
+  },
+  {
+    "id": "airport-13",
+    "situationId": "airport",
+    "speaker": "them",
+    "japanese": "この先のエスカレーターを降りてください。",
+    "furigana": "このさきのエすかれーたーをおりてください。",
+    "korean": "이 앞의 에스컬레이터를 타고 내려가세요.",
+    "note": "공항 내 이동 경로를 안내받을 때 듣는 말입니다."
+  },
+  {
+    "id": "airport-14",
+    "situationId": "airport",
+    "speaker": "me",
+    "japanese": "ここから東京駅までどれくらいかかりますか？",
+    "furigana": "ここからとうきょうえきまでどれくらいかかりますか？",
+    "korean": "여기서 도쿄역까지 얼마나 걸리나요?",
+    "note": "시내 이동 소요 시간을 물을 때 사용합니다."
+  },
+  {
+    "id": "airport-15",
+    "situationId": "airport",
+    "speaker": "them",
+    "japanese": "電車で約60分かかります。",
+    "furigana": "でんしゃでやくろくじゅっぷんかかります。",
+    "korean": "전철로 약 60분 걸립니다.",
+    "note": "소요 시간에 대한 답변을 들을 때 사용합니다."
+  },
+  {
+    "id": "hotel-1",
+    "situationId": "hotel",
+    "speaker": "me",
+    "japanese": "チェックインをお願いします。",
+    "furigana": "ちぇっくいんをおねがいします。",
+    "korean": "체크인 부탁드립니다.",
+    "note": "숙소에 도착해서 처음 말할 때 사용합니다."
+  },
+  {
+    "id": "hotel-2",
+    "situationId": "hotel",
+    "speaker": "them",
+    "japanese": "ご予約のお名前を教えていただけますか？",
+    "furigana": "ごよやくのおなまえをおしえていただけますか？",
+    "korean": "예약하신 성함을 말씀해 주시겠습니까?",
+    "note": "직원이 예약 확인을 위해 묻는 질문입니다."
+  },
+  {
+    "id": "hotel-3",
+    "situationId": "hotel",
+    "speaker": "me",
+    "japanese": "荷物を預かっていただけますか？",
+    "furigana": "にもつをあずかっていただけますか？",
+    "korean": "짐을 좀 맡길 수 있을까요?",
+    "note": "체크인 전이나 체크아웃 후에 짐 보관을 요청할 때 씁니다."
+  },
+  {
+    "id": "hotel-4",
+    "situationId": "hotel",
+    "speaker": "them",
+    "japanese": "お部屋の準備ができるまで、こちらでお待ちください。",
+    "furigana": "おへやのじゅんびができるまで、こちらでおまちください。",
+    "korean": "방 준비가 될 때까지 여기서 기다려 주세요.",
+    "note": "체크인 시간이 조금 남았을 때 직원이 안내하는 말입니다."
+  },
+  {
+    "id": "hotel-5",
+    "situationId": "hotel",
+    "speaker": "me",
+    "japanese": "Wi-Fiのパスワードを教えてください。",
+    "furigana": "わいふぁいのぱすわーどをおしえてください。",
+    "korean": "와이파이 비밀번호를 알려주세요.",
+    "note": "숙소 내 인터넷 연결이 필요할 때 묻는 표현입니다."
+  },
+  {
+    "id": "hotel-6",
+    "situationId": "hotel",
+    "speaker": "me",
+    "japanese": "タオルを追加でもらえますか？",
+    "furigana": "たおるをついかでもらえますか？",
+    "korean": "수건을 추가로 받을 수 있을까요?",
+    "note": "수건이 부족할 때 프런트에 요청하는 표현입니다."
+  },
+  {
+    "id": "hotel-7",
+    "situationId": "hotel",
+    "speaker": "them",
+    "japanese": "チェックアウトは午前１１時です。",
+    "furigana": "ちぇっくあうとはごぜんじゅういちじです。",
+    "korean": "체크아웃은 오전 11시입니다.",
+    "note": "직원이 체크아웃 시간을 안내할 때 사용하는 말입니다."
+  },
+  {
+    "id": "hotel-8",
+    "situationId": "hotel",
+    "speaker": "me",
+    "japanese": "部屋の鍵を失くしてしまいました。",
+    "furigana": "へやのかぎをなくしてしまいました。",
+    "korean": "방 열쇠를 잃어버렸습니다.",
+    "note": "열쇠를 분실하여 당황스러운 상황에서 도움을 요청할 때 씁니다."
+  },
+  {
+    "id": "hotel-9",
+    "situationId": "hotel",
+    "speaker": "me",
+    "japanese": "近くにコンビニはありますか？",
+    "furigana": "ちかくにこんびにはありますか？",
+    "korean": "근처에 편의점이 있나요?",
+    "note": "숙소 주변 편의시설을 물어볼 때 유용합니다."
+  },
+  {
+    "id": "hotel-10",
+    "situationId": "hotel",
+    "speaker": "them",
+    "japanese": "カードキーをこちらにかざしてください。",
+    "furigana": "かーどきーをこちらにかざしてください。",
+    "korean": "카드키를 여기에 대주세요.",
+    "note": "엘리베이터나 출입문 이용 시 직원이 안내하는 표현입니다."
+  },
+  {
+    "id": "hotel-11",
+    "situationId": "hotel",
+    "speaker": "me",
+    "japanese": "朝食は何時までですか？",
+    "furigana": "ちょうしょくはなんじまでですか？",
+    "korean": "조식은 몇 시까지인가요?",
+    "note": "아침 식사 시간을 확인하고 싶을 때 사용합니다."
+  },
+  {
+    "id": "hotel-12",
+    "situationId": "hotel",
+    "speaker": "me",
+    "japanese": "タクシーを呼んでもらえますか？",
+    "furigana": "たくしーをよんでもらえますか？",
+    "korean": "택시 좀 불러주시겠어요?",
+    "note": "이동을 위해 택시를 요청할 때 씁니다."
+  },
+  {
+    "id": "hotel-13",
+    "situationId": "hotel",
+    "speaker": "them",
+    "japanese": "お忘れ物がないようご注意ください。",
+    "furigana": "おわすれものがないようごちゅういください。",
+    "korean": "분실물이 없도록 주의해 주세요.",
+    "note": "체크아웃 시 직원이 정중하게 건네는 확인 인사입니다."
+  },
+  {
+    "id": "hotel-14",
+    "situationId": "hotel",
+    "speaker": "me",
+    "japanese": "明日の朝、モーニングコールをお願いできますか？",
+    "furigana": "あしたのあさ、もーにんぐこーるをおねがいできますか？",
+    "korean": "내일 아침 모닝콜을 부탁할 수 있을까요?",
+    "note": "일찍 일어나야 할 때 요청하는 표현입니다."
+  },
+  {
+    "id": "hotel-15",
+    "situationId": "hotel",
+    "speaker": "me",
+    "japanese": "チェックアウトをお願いします。",
+    "furigana": "ちぇっくあうとをおねがいします。",
+    "korean": "체크아웃 하겠습니다.",
+    "note": "숙소를 떠날 때 프런트에서 하는 인사입니다."
+  },
+  {
+    "id": "restaurant-1",
+    "situationId": "restaurant",
+    "speaker": "me",
+    "japanese": "一人ですが、入れますか？",
+    "furigana": "ひとりですが、いれますか？",
+    "korean": "혼자인데 들어갈 수 있나요?",
+    "note": "식당에 들어갈 때 자리가 있는지 물어보는 표현입니다."
+  },
+  {
+    "id": "restaurant-2",
+    "situationId": "restaurant",
+    "speaker": "them",
+    "japanese": "いらっしゃいませ。食券をお願いします。",
+    "furigana": "いらっしゃいませ。しょっけんをおねがいします。",
+    "korean": "어서 오세요. 식권을 부탁드립니다.",
+    "note": "입구 자판기에서 먼저 식권을 사야 할 때 점원이 하는 말입니다."
+  },
+  {
+    "id": "restaurant-3",
+    "situationId": "restaurant",
+    "speaker": "me",
+    "japanese": "おすすめのラーメンは何ですか？",
+    "furigana": "おすすめのらーめんはなんですか？",
+    "korean": "추천 라멘이 무엇인가요?",
+    "note": "메뉴 선택이 어려울 때 점원에게 추천을 구하는 질문입니다."
+  },
+  {
+    "id": "restaurant-4",
+    "situationId": "restaurant",
+    "speaker": "them",
+    "japanese": "麺の硬さはどうなさいますか？",
+    "furigana": "めんのかたさはどうなさいますか？",
+    "korean": "면의 익힘 정도는 어떻게 해드릴까요?",
+    "note": "라멘집에서 면의 삶기 정도(꼬들함 등)를 물어보는 질문입니다."
+  },
+  {
+    "id": "restaurant-5",
+    "situationId": "restaurant",
+    "speaker": "me",
+    "japanese": "麺は硬めでお願いします。",
+    "furigana": "めんはかためでおねがいします。",
+    "korean": "면은 꼬들하게 부탁드립니다.",
+    "note": "면의 익힘 정도를 '카타메(단단하게)'로 요청할 때 사용합니다."
+  },
+  {
+    "id": "restaurant-6",
+    "situationId": "restaurant",
+    "speaker": "me",
+    "japanese": "味の濃さは普通でお願いします。",
+    "furigana": "あじのこさはふつうでおねがいします。",
+    "korean": "국물 간은 보통으로 부탁드립니다.",
+    "note": "라멘 국물의 염도를 조절할 때 사용하는 표현입니다."
+  },
+  {
+    "id": "restaurant-7",
+    "situationId": "restaurant",
+    "speaker": "them",
+    "japanese": "ニンニクや背脂は入れますか？",
+    "furigana": "にんにくやせあぶらはいれますか？",
+    "korean": "마늘이나 등비계(기름) 넣으시겠습니까?",
+    "note": "지로계 라멘집 등에서 토핑을 물어볼 때 자주 듣는 질문입니다."
+  },
+  {
+    "id": "restaurant-8",
+    "situationId": "restaurant",
+    "speaker": "me",
+    "japanese": "ニンニクなしでお願いします。",
+    "furigana": "にんにくなしでおねがいします。",
+    "korean": "마늘은 빼주세요.",
+    "note": "마늘을 넣고 싶지 않을 때 사용하는 표현입니다."
+  },
+  {
+    "id": "restaurant-9",
+    "situationId": "restaurant",
+    "speaker": "me",
+    "japanese": "すみません、お水をもらえますか？",
+    "furigana": "すみません、おみずをもらえますか？",
+    "korean": "죄송합니다, 물 좀 주실 수 있나요?",
+    "note": "물이 부족할 때 점원을 부르는 표현입니다."
+  },
+  {
+    "id": "restaurant-10",
+    "situationId": "restaurant",
+    "speaker": "them",
+    "japanese": "お冷はセルフサービスになっております。",
+    "furigana": "おひやはせるふさーびすになっております。",
+    "korean": "물은 셀프입니다.",
+    "note": "물이 셀프라는 안내를 들었을 때 사용됩니다."
+  },
+  {
+    "id": "restaurant-11",
+    "situationId": "restaurant",
+    "speaker": "me",
+    "japanese": "紙エプロンはありますか？",
+    "furigana": "かみえぷろんはありますか？",
+    "korean": "일회용 앞치마 있나요?",
+    "note": "국물이 옷에 튀는 것을 방지하기 위해 앞치마를 찾을 때 씁니다."
+  },
+  {
+    "id": "restaurant-12",
+    "situationId": "restaurant",
+    "speaker": "me",
+    "japanese": "これ、持ち帰りはできますか？",
+    "furigana": "これ、もちかえりはできますか？",
+    "korean": "이거 포장 가능한가요?",
+    "note": "음식을 남겼거나 따로 싸가고 싶을 때 묻는 표현입니다."
+  },
+  {
+    "id": "restaurant-13",
+    "situationId": "restaurant",
+    "speaker": "them",
+    "japanese": "申し訳ございません、テイクアウトはやっておりません。",
+    "furigana": "もうしわけございません、ていくあうとはやっておりません。",
+    "korean": "죄송합니다만, 포장은 하지 않고 있습니다.",
+    "note": "포장이 안 되는 식당에서 거절의 답변을 들을 때입니다."
+  },
+  {
+    "id": "restaurant-14",
+    "situationId": "restaurant",
+    "speaker": "me",
+    "japanese": "お会計お願いします。",
+    "furigana": "おかいけいおねがいします。",
+    "korean": "계산 부탁드립니다.",
+    "note": "식사를 마친 후 계산하겠다고 알릴 때 사용합니다."
+  },
+  {
+    "id": "restaurant-15",
+    "situationId": "restaurant",
+    "speaker": "me",
+    "japanese": "カードは使えますか？",
+    "furigana": "かーどはつかえますか？",
+    "korean": "카드 사용할 수 있나요?",
+    "note": "현금 이외의 결제 수단이 가능한지 물어보는 표현입니다."
+  },
+  {
+    "id": "convenience-store-1",
+    "situationId": "convenience-store",
+    "speaker": "me",
+    "japanese": "これをお願いします。",
+    "furigana": "これをおねがいします。",
+    "korean": "이거 계산해 주세요.",
+    "note": "물건을 계산대에 올려두고 건네는 가장 일반적인 표현입니다."
+  },
+  {
+    "id": "convenience-store-2",
+    "situationId": "convenience-store",
+    "speaker": "them",
+    "japanese": "いらっしゃいませ。",
+    "furigana": "いらっしゃいませ。",
+    "korean": "어서 오세요.",
+    "note": "편의점에 들어갈 때 점원이 건네는 인사입니다."
+  },
+  {
+    "id": "convenience-store-3",
+    "situationId": "convenience-store",
+    "speaker": "them",
+    "japanese": "袋はご利用ですか？",
+    "furigana": "ふくろはごりようですか？",
+    "korean": "봉투 필요하세요?",
+    "note": "일본은 비닐봉지가 유료이므로 보통 물어봅니다."
+  },
+  {
+    "id": "convenience-store-4",
+    "situationId": "convenience-store",
+    "speaker": "me",
+    "japanese": "はい、お願いします。",
+    "furigana": "はい、おねがいします。",
+    "korean": "네, 부탁합니다.",
+    "note": "봉투가 필요할 때 긍정하는 대답입니다."
+  },
+  {
+    "id": "convenience-store-5",
+    "situationId": "convenience-store",
+    "speaker": "me",
+    "japanese": "袋は大丈夫です。",
+    "furigana": "ふくろはだいじょうぶです。",
+    "korean": "봉투는 괜찮습니다.",
+    "note": "봉투가 필요 없을 때 거절하는 표현입니다."
+  },
+  {
+    "id": "convenience-store-6",
+    "situationId": "convenience-store",
+    "speaker": "them",
+    "japanese": "お弁当、温めますか？",
+    "furigana": "おべんとう、あたためますか？",
+    "korean": "도시락 데워 드릴까요?",
+    "note": "도시락이나 삼각김밥 등을 샀을 때 점원이 물어봅니다."
+  },
+  {
+    "id": "convenience-store-7",
+    "situationId": "convenience-store",
+    "speaker": "me",
+    "japanese": "はい、お願いします。",
+    "furigana": "はい、おねがいします。",
+    "korean": "네, 부탁합니다.",
+    "note": "데워달라고 할 때 사용하는 간단한 응답입니다."
+  },
+  {
+    "id": "convenience-store-8",
+    "situationId": "convenience-store",
+    "speaker": "me",
+    "japanese": "そのままがいいです。",
+    "furigana": "そのままがいいです。",
+    "korean": "그대로가 좋습니다(데우지 마세요).",
+    "note": "데우지 않고 가져가고 싶을 때 사용합니다."
+  },
+  {
+    "id": "convenience-store-9",
+    "situationId": "convenience-store",
+    "speaker": "them",
+    "japanese": "お箸とおしぼりはお付けしますか？",
+    "furigana": "おはしとおしぼりはおつけしますか？",
+    "korean": "젓가락이랑 물티슈는 넣어드릴까요?",
+    "note": "도시락을 사면 점원이 종종 함께 물어봅니다."
+  },
+  {
+    "id": "convenience-store-10",
+    "situationId": "convenience-store",
+    "speaker": "me",
+    "japanese": "お箸は結構です。",
+    "furigana": "おはしはけっこうです。",
+    "korean": "젓가락은 괜찮습니다.",
+    "note": "숙소에 젓가락이 있을 때 거절하는 정중한 표현입니다."
+  },
+  {
+    "id": "convenience-store-11",
+    "situationId": "convenience-store",
+    "speaker": "them",
+    "japanese": "ポイントカードはお持ちですか？",
+    "furigana": "ポイントカードはおもちですか？",
+    "korean": "포인트 카드 가지고 계신가요?",
+    "note": "결제 전 적립 카드를 묻는 단골 질문입니다."
+  },
+  {
+    "id": "convenience-store-12",
+    "situationId": "convenience-store",
+    "speaker": "me",
+    "japanese": "持っていません。",
+    "furigana": "もっていません。",
+    "korean": "없습니다.",
+    "note": "카드나 앱이 없다고 대답할 때 씁니다."
+  },
+  {
+    "id": "convenience-store-13",
+    "situationId": "convenience-store",
+    "speaker": "them",
+    "japanese": "合計で850円になります。",
+    "furigana": "ごうけいではっぴゃくごじゅうえんになります。",
+    "korean": "합계 850엔입니다.",
+    "note": "총 결제 금액을 알려줄 때 점원이 하는 말입니다."
+  },
+  {
+    "id": "convenience-store-14",
+    "situationId": "convenience-store",
+    "speaker": "me",
+    "japanese": "カードでお願いします。",
+    "furigana": "カードでおねがいします。",
+    "korean": "카드로 계산할게요.",
+    "note": "신용카드 결제를 원할 때 사용합니다."
+  },
+  {
+    "id": "convenience-store-15",
+    "situationId": "convenience-store",
+    "speaker": "me",
+    "japanese": "Suicaで支払います。",
+    "furigana": "Ｓｕｉｃａでしはらいます。",
+    "korean": "스이카로 결제하겠습니다.",
+    "note": "교통카드(스이카 등)로 결제할 때 사용합니다."
+  },
+  {
+    "id": "train-1",
+    "situationId": "train",
+    "speaker": "me",
+    "japanese": "新宿駅までの切符を買いたいです。",
+    "furigana": "しんじゅくえきまでのきっぷをかいたいです。",
+    "korean": "신주쿠역까지 가는 표를 사고 싶습니다.",
+    "note": "역 매표소에서 목적지까지 표를 구매할 때 사용합니다."
+  },
+  {
+    "id": "train-2",
+    "situationId": "train",
+    "speaker": "them",
+    "japanese": "どの路線をご利用ですか？",
+    "furigana": "どのろせんをごりようですか？",
+    "korean": "어떤 노선을 이용하시나요?",
+    "note": "직원이 목적지로 가는 노선을 확인하기 위해 묻는 말입니다."
+  },
+  {
+    "id": "train-3",
+    "situationId": "train",
+    "speaker": "me",
+    "japanese": "この切符で渋谷まで行けますか？",
+    "furigana": "このきっぷでしぶやまでいけますか？",
+    "korean": "이 표로 시부야까지 갈 수 있나요?",
+    "note": "구매한 표가 목적지까지 유효한지 확인할 때 사용합니다."
+  },
+  {
+    "id": "train-4",
+    "situationId": "train",
+    "speaker": "them",
+    "japanese": "すみません、ここはJRの乗り場ではありません。",
+    "furigana": "すみません、ここはじぇいあールののりばではありません。",
+    "korean": "죄송합니다, 이곳은 JR 타는 곳이 아닙니다.",
+    "note": "길을 잘못 들었을 때 역무원에게서 흔히 듣는 안내입니다."
+  },
+  {
+    "id": "train-5",
+    "situationId": "train",
+    "speaker": "me",
+    "japanese": "山手線のホームはどこですか？",
+    "furigana": "やまのてせんのほーむはどこですか？",
+    "korean": "야마노테선 승강장은 어디인가요?",
+    "note": "역 안에서 특정 노선 플랫폼을 찾을 때 물어보는 표현입니다."
+  },
+  {
+    "id": "train-6",
+    "situationId": "train",
+    "speaker": "them",
+    "japanese": "次は新宿、新宿です。",
+    "furigana": "つぎはしんじゅく、しんじゅくです。",
+    "korean": "다음은 신주쿠, 신주쿠입니다.",
+    "note": "지하철 내 안내 방송으로 자주 듣게 되는 표현입니다."
+  },
+  {
+    "id": "train-7",
+    "situationId": "train",
+    "speaker": "me",
+    "japanese": "銀座線への乗り換えはどう行けばいいですか？",
+    "furigana": "ぎんざせんへののりかえはどういけばいいですか？",
+    "korean": "긴자선으로 갈아타려면 어떻게 가야 하나요?",
+    "note": "환승 통로를 찾기 어려울 때 역무원에게 묻는 표현입니다."
+  },
+  {
+    "id": "train-8",
+    "situationId": "train",
+    "speaker": "them",
+    "japanese": "あちらのエスカレーターを上がってください。",
+    "furigana": "あちらのえすかれーたーをあがってください。",
+    "korean": "저쪽 에스컬레이터를 타고 올라가세요.",
+    "note": "역무원이 환승 경로를 안내해 줄 때 듣는 표현입니다."
+  },
+  {
+    "id": "train-9",
+    "situationId": "train",
+    "speaker": "me",
+    "japanese": "この電車は東京駅に止まりますか？",
+    "furigana": "このでんしゃはとうきょうえきにとまりますか？",
+    "korean": "이 전차는 도쿄역에 서나요?",
+    "note": "탑승 전 해당 열차가 목적지에 정차하는지 확인할 때 씁니다."
+  },
+  {
+    "id": "train-10",
+    "situationId": "train",
+    "speaker": "them",
+    "japanese": "次は終点、東京です。",
+    "furigana": "つぎはしゅうてん、とうきょうです。",
+    "korean": "다음은 종점, 도쿄입니다.",
+    "note": "열차가 종착역에 도착하기 전 방송으로 들을 수 있습니다."
+  },
+  {
+    "id": "train-11",
+    "situationId": "train",
+    "speaker": "me",
+    "japanese": "すみません、ICカードにチャージしたいです。",
+    "furigana": "すみません、あいしーかーどにちゃーじしたいです。",
+    "korean": "죄송합니다, 교통카드에 충전하고 싶습니다.",
+    "note": "잔액이 부족할 때 역무원에게 도움을 요청할 때 사용합니다."
+  },
+  {
+    "id": "train-12",
+    "situationId": "train",
+    "speaker": "them",
+    "japanese": "こちらにカードを置いてください。",
+    "furigana": "こちらにかーどをおいてください。",
+    "korean": "여기에 카드를 올려두세요.",
+    "note": "충전 기기나 역무원이 카드를 놓으라고 지시할 때 듣는 말입니다."
+  },
+  {
+    "id": "train-13",
+    "situationId": "train",
+    "speaker": "me",
+    "japanese": "一番近い出口はどこですか？",
+    "furigana": "いちばんちかいでぐちはどこですか？",
+    "korean": "가장 가까운 출구는 어디인가요?",
+    "note": "역에서 나와 목적지로 향할 때 출구를 물어볼 때 씁니다."
+  },
+  {
+    "id": "train-14",
+    "situationId": "train",
+    "speaker": "them",
+    "japanese": "出口は改札を出て右側です。",
+    "furigana": "でぐちはかいさつをでてみぎがわです。",
+    "korean": "출구는 개찰구를 나가서 오른쪽입니다.",
+    "note": "출구 방향을 알려줄 때 직원에게서 듣는 답변입니다."
+  },
+  {
+    "id": "train-15",
+    "situationId": "train",
+    "speaker": "me",
+    "japanese": "迷ってしまいました。ここからどう行けばいいですか？",
+    "furigana": "まよってしまいました。ここからどういけばいいですか？",
+    "korean": "길을 잃었습니다. 여기서 어떻게 가야 하나요?",
+    "note": "역이 너무 복잡해서 현재 위치를 모를 때 정중하게 묻는 표현입니다."
+  },
+  {
+    "id": "shopping-1",
+    "situationId": "shopping",
+    "speaker": "me",
+    "japanese": "すみません、この服の他のサイズはありますか？",
+    "furigana": "すみません、このふくのほかのサイズはありますか？",
+    "korean": "죄송합니다, 이 옷 다른 사이즈 있나요?",
+    "note": "원하는 사이즈를 찾고 싶을 때 사용합니다."
+  },
+  {
+    "id": "shopping-2",
+    "situationId": "shopping",
+    "speaker": "me",
+    "japanese": "これの他の色はありますか？",
+    "furigana": "これのほかのいろはありますか？",
+    "korean": "이거 다른 색상 있나요?",
+    "note": "다른 색상을 확인하고 싶을 때 사용합니다."
+  },
+  {
+    "id": "shopping-3",
+    "situationId": "shopping",
+    "speaker": "them",
+    "japanese": "こちら、試着室は奥にございます。",
+    "furigana": "こちら、しちゃくしつはおくにございます。",
+    "korean": "여기, 탈의실은 안쪽에 있습니다.",
+    "note": "점원이 탈의실 위치를 안내할 때 하는 말입니다."
+  },
+  {
+    "id": "shopping-4",
+    "situationId": "shopping",
+    "speaker": "me",
+    "japanese": "試着してもいいですか？",
+    "furigana": "しちゃくしてもいいですか？",
+    "korean": "입어봐도 될까요?",
+    "note": "시착 허락을 구할 때 사용합니다."
+  },
+  {
+    "id": "shopping-5",
+    "situationId": "shopping",
+    "speaker": "me",
+    "japanese": "ちょっとサイズが小さいです。",
+    "furigana": "ちょっとサイズがちいさいです。",
+    "korean": "사이즈가 좀 작네요.",
+    "note": "입어본 후 사이즈가 맞지 않을 때 표현합니다."
+  },
+  {
+    "id": "shopping-6",
+    "situationId": "shopping",
+    "speaker": "them",
+    "japanese": "お会計はご一緒でよろしいですか？",
+    "furigana": "おかいけいはごいっしょでよろしいですか？",
+    "korean": "결제는 같이 도와드릴까요?",
+    "note": "여러 물건을 살 때 한 번에 결제할지 묻는 말입니다."
+  },
+  {
+    "id": "shopping-7",
+    "situationId": "shopping",
+    "speaker": "me",
+    "japanese": "免税の手続きをお願いします。",
+    "furigana": "めんぜいのてつづきをおねがいします。",
+    "korean": "면세 수속 부탁드립니다.",
+    "note": "면세를 받고 싶을 때 사용합니다."
+  },
+  {
+    "id": "shopping-8",
+    "situationId": "shopping",
+    "speaker": "me",
+    "japanese": "パスポートを見せればいいですか？",
+    "furigana": "パスポートをみせればいいですか？",
+    "korean": "여권을 보여드리면 되나요?",
+    "note": "면세 수속 시 여권이 필요한지 확인할 때 사용합니다."
+  },
+  {
+    "id": "shopping-9",
+    "situationId": "shopping",
+    "speaker": "them",
+    "japanese": "パスポートを拝見してもよろしいですか？",
+    "furigana": "パスポートをはいけんしてもよろしいですか？",
+    "korean": "여권 좀 보여주시겠습니까?",
+    "note": "면세 수속을 위해 점원이 여권을 요구할 때 사용합니다."
+  },
+  {
+    "id": "shopping-10",
+    "situationId": "shopping",
+    "speaker": "me",
+    "japanese": "プレゼント用なので、ラッピングできますか？",
+    "furigana": "プレゼントようなので、ラッピングできますか？",
+    "korean": "선물용이라 포장 가능할까요?",
+    "note": "선물 포장을 요청할 때 사용합니다."
+  },
+  {
+    "id": "shopping-11",
+    "situationId": "shopping",
+    "speaker": "them",
+    "japanese": "袋はご利用ですか？",
+    "furigana": "ふくろはごりようですか？",
+    "korean": "봉투 필요하신가요?",
+    "note": "계산 시 점원이 비닐봉지 구매 여부를 물을 때 사용합니다."
+  },
+  {
+    "id": "shopping-12",
+    "situationId": "shopping",
+    "speaker": "me",
+    "japanese": "袋は結構です。",
+    "furigana": "ふくろはけっこうです。",
+    "korean": "봉투는 괜찮습니다.",
+    "note": "봉투가 필요 없을 때 거절하는 표현입니다."
+  },
+  {
+    "id": "shopping-13",
+    "situationId": "shopping",
+    "speaker": "them",
+    "japanese": "合計で〇〇円になります。",
+    "furigana": "ごうけいで〇〇えんになります。",
+    "korean": "합계 00엔입니다.",
+    "note": "점원이 총 결제 금액을 알려줄 때 사용합니다."
+  },
+  {
+    "id": "shopping-14",
+    "situationId": "shopping",
+    "speaker": "me",
+    "japanese": "クレジットカードで支払えますか？",
+    "furigana": "クレジットカードでしはらえますか？",
+    "korean": "신용카드로 결제할 수 있나요?",
+    "note": "카드 결제 가능 여부를 물을 때 사용합니다."
+  },
+  {
+    "id": "shopping-15",
+    "situationId": "shopping",
+    "speaker": "them",
+    "japanese": "こちらの端末にカードを差し込んでください。",
+    "furigana": "こちらのたんまつにカードをさしこんでください。",
+    "korean": "이 단말기에 카드를 꽂아주세요.",
+    "note": "점원이 카드 결제 방법을 안내할 때 사용합니다."
+  },
+  {
+    "id": "directions-1",
+    "situationId": "directions",
+    "speaker": "me",
+    "japanese": "すみません、東京駅までどうやって行けばいいですか？",
+    "furigana": "すみません、とうきょうえきまでどうやっていけばいいですか？",
+    "korean": "실례합니다, 도쿄역까지 어떻게 가야 하나요?",
+    "note": "목적지를 물어볼 때 가장 기본적인 표현입니다."
+  },
+  {
+    "id": "directions-2",
+    "situationId": "directions",
+    "speaker": "them",
+    "japanese": "ここからだと、地下鉄が一番早いですよ。",
+    "furigana": "ここからだと、ちかてつがいちばんはやいですよ。",
+    "korean": "여기서부터는 지하철이 제일 빨라요.",
+    "note": "상대방이 가장 효율적인 교통수단을 추천해 줄 때 사용합니다."
+  },
+  {
+    "id": "directions-3",
+    "situationId": "directions",
+    "speaker": "me",
+    "japanese": "ここから歩いてどのくらいかかりますか？",
+    "furigana": "ここからあるいてどのくらいかかりますか？",
+    "korean": "여기서 걸어서 얼마나 걸리나요?",
+    "note": "도보 이동 시간을 확인할 때 필수적인 질문입니다."
+  },
+  {
+    "id": "directions-4",
+    "situationId": "directions",
+    "speaker": "them",
+    "japanese": "歩くと15分くらいかかります。",
+    "furigana": "あるくとじゅうごふんくらいかかります。",
+    "korean": "걸으면 15분 정도 걸려요.",
+    "note": "예상 소요 시간을 안내받을 때 듣게 되는 표현입니다."
+  },
+  {
+    "id": "directions-5",
+    "situationId": "directions",
+    "speaker": "me",
+    "japanese": "この近くにバス停はありますか？",
+    "furigana": "このちかくにばすていはありますか？",
+    "korean": "이 근처에 버스 정류장이 있나요?",
+    "note": "지하철역이 멀 때 버스를 찾기 위해 묻는 질문입니다."
+  },
+  {
+    "id": "directions-6",
+    "situationId": "directions",
+    "speaker": "them",
+    "japanese": "次の信号を右に曲がってください。",
+    "furigana": "つぎのしんごうをみぎにまがってください。",
+    "korean": "다음 신호등에서 우회전하세요.",
+    "note": "길을 안내받을 때 가장 많이 듣는 방향 지시어입니다."
+  },
+  {
+    "id": "directions-7",
+    "situationId": "directions",
+    "speaker": "me",
+    "japanese": "すみません、迷ってしまったのですが、ここはどう行きますか？",
+    "furigana": "すみません、まよってしまったのですが、ここはどういきますか？",
+    "korean": "죄송한데 길을 잃어서요, 여기 어떻게 가나요?",
+    "note": "지도를 보여주며 현 위치를 모를 때 사용합니다."
+  },
+  {
+    "id": "directions-8",
+    "situationId": "directions",
+    "speaker": "them",
+    "japanese": "道なりに真っすぐ進んでください。",
+    "furigana": "みちなりにまっすぐすすんでください。",
+    "korean": "길을 따라 쭉 직진하세요.",
+    "note": "직진하라는 안내를 들을 때 사용됩니다."
+  },
+  {
+    "id": "directions-9",
+    "situationId": "directions",
+    "speaker": "me",
+    "japanese": "この地図の現在地はどこですか？",
+    "furigana": "このちずのげんざいちはどこですか？",
+    "korean": "이 지도에서 현재 위치는 어디인가요?",
+    "note": "지도를 보고도 현재 위치를 가늠하기 어려울 때 묻습니다."
+  },
+  {
+    "id": "directions-10",
+    "situationId": "directions",
+    "speaker": "them",
+    "japanese": "すぐそこにありますよ。",
+    "furigana": "すぐそこにありますよ。",
+    "korean": "바로 저기에 있어요.",
+    "note": "목적지가 시야에 들어왔을 때 안내받는 표현입니다."
+  },
+  {
+    "id": "directions-11",
+    "situationId": "directions",
+    "speaker": "me",
+    "japanese": "駅の出口は何番が一番近いですか？",
+    "furigana": "えきのでぐちはなんばんがいちばんちかいですか？",
+    "korean": "역 출구는 몇 번이 제일 가깝나요?",
+    "note": "복잡한 도쿄의 역 내부에서 출구를 찾을 때 유용합니다."
+  },
+  {
+    "id": "directions-12",
+    "situationId": "directions",
+    "speaker": "them",
+    "japanese": "左側の階段を上がるとすぐです。",
+    "furigana": "ひだりがわのかいだんをあがるとすぐです。",
+    "korean": "왼쪽 계단으로 올라가면 바로예요.",
+    "note": "특정 위치로 이동하는 방법을 들을 때 사용됩니다."
+  },
+  {
+    "id": "directions-13",
+    "situationId": "directions",
+    "speaker": "me",
+    "japanese": "すみません、もう一度教えていただけますか？",
+    "furigana": "すみません、もういちどおしえていただけますか？",
+    "korean": "죄송하지만 한 번 더 알려주시겠어요?",
+    "note": "길 안내가 빠르거나 이해하기 어려울 때 정중하게 재문의합니다."
+  },
+  {
+    "id": "directions-14",
+    "situationId": "directions",
+    "speaker": "them",
+    "japanese": "わかりにくいので、地図を指さしますね。",
+    "furigana": "わかりにくいので、ちずをゆびさしますね。",
+    "korean": "설명하기 어려우니 지도를 짚어 드릴게요.",
+    "note": "상대방이 친절하게 지도를 통해 길을 알려주겠다고 할 때 듣는 표현입니다."
+  },
+  {
+    "id": "directions-15",
+    "situationId": "directions",
+    "speaker": "me",
+    "japanese": "ご丁寧にありがとうございます。",
+    "furigana": "ごていねいにありがとうございます。",
+    "korean": "친절하게 알려주셔서 감사합니다.",
+    "note": "길 안내를 받은 후 감사 인사를 전할 때 사용합니다."
+  },
+  {
+    "id": "emergency-1",
+    "situationId": "emergency",
+    "speaker": "me",
+    "japanese": "すみません、熱があるみたいです。",
+    "furigana": "すみません、ねつがあるみたいです。",
+    "korean": "죄송합니다, 열이 있는 것 같아요.",
+    "note": "약국이나 병원에서 몸 상태를 처음 말할 때 사용합니다."
+  },
+  {
+    "id": "emergency-2",
+    "situationId": "emergency",
+    "speaker": "me",
+    "japanese": "頭がずっと痛いんです。",
+    "furigana": "あたまがずっといたいんです。",
+    "korean": "머리가 계속 아파요.",
+    "note": "지속적인 통증을 호소하며 약을 추천받을 때 씁니다."
+  },
+  {
+    "id": "emergency-3",
+    "situationId": "emergency",
+    "speaker": "them",
+    "japanese": "お腹の調子はいかがですか？",
+    "furigana": "おなかのちょうしはいかがですか？",
+    "korean": "배 상태는 어떠신가요?",
+    "note": "약사가 증상을 확인할 때 묻는 표현입니다."
+  },
+  {
+    "id": "emergency-4",
+    "situationId": "emergency",
+    "speaker": "me",
+    "japanese": "風邪薬はありますか？",
+    "furigana": "かぜぐすりはありますか？",
+    "korean": "감기약 있나요?",
+    "note": "약국에서 구체적인 약을 찾을 때 묻습니다."
+  },
+  {
+    "id": "emergency-5",
+    "situationId": "emergency",
+    "speaker": "them",
+    "japanese": "食後に一錠飲んでください。",
+    "furigana": "しょくごにいちじょうのんでください。",
+    "korean": "식후에 한 알 드세요.",
+    "note": "약사가 복용법을 안내할 때 하는 말입니다."
+  },
+  {
+    "id": "emergency-6",
+    "situationId": "emergency",
+    "speaker": "me",
+    "japanese": "パスポートをなくしてしまいました。",
+    "furigana": "ぱすぽーとをなくしてしまいました。",
+    "korean": "여권을 잃어버렸습니다.",
+    "note": "경찰서나 대사관에서 분실 신고를 할 때 사용합니다."
+  },
+  {
+    "id": "emergency-7",
+    "situationId": "emergency",
+    "speaker": "them",
+    "japanese": "どこでなくされましたか？",
+    "furigana": "どこでなくされましたか？",
+    "korean": "어디서 잃어버리셨나요?",
+    "note": "경찰이 분실 장소를 확인할 때 사용하는 정중한 질문입니다."
+  },
+  {
+    "id": "emergency-8",
+    "situationId": "emergency",
+    "speaker": "me",
+    "japanese": "最後に財布を見たのはどこですか？",
+    "furigana": "さいごにさいふをみたのはどこですか？",
+    "korean": "마지막으로 지갑을 본 곳이 어디인가요?",
+    "note": "본인이 스스로 기억을 되짚어보며 말할 때 사용합니다."
+  },
+  {
+    "id": "emergency-9",
+    "situationId": "emergency",
+    "speaker": "them",
+    "japanese": "遺失物届を作成しますね。",
+    "furigana": "いしつぶつとどけをさくせいしますね。",
+    "korean": "분실물 신고서를 작성해 드릴게요.",
+    "note": "경찰관이 분실 신고 접수를 진행할 때 하는 말입니다."
+  },
+  {
+    "id": "emergency-10",
+    "situationId": "emergency",
+    "speaker": "me",
+    "japanese": "クレジットカードを止めたいです。",
+    "furigana": "くれじっとかーどをとめたいです。",
+    "korean": "신용카드를 정지하고 싶습니다.",
+    "note": "지갑 분실 시 카드사나 은행에 전화할 때 사용합니다."
+  },
+  {
+    "id": "emergency-11",
+    "situationId": "emergency",
+    "speaker": "them",
+    "japanese": "こちらに住所と名前を書いてください。",
+    "furigana": "こちらにじゅうしょとなまえをかいてください。",
+    "korean": "여기에 주소와 성함을 써주세요.",
+    "note": "각종 서류 작성 시 안내받을 때 자주 듣는 문장입니다."
+  },
+  {
+    "id": "emergency-12",
+    "situationId": "emergency",
+    "speaker": "me",
+    "japanese": "近くに病院はありますか？",
+    "furigana": "ちかくにびょういんはありますか？",
+    "korean": "근처에 병원이 있나요?",
+    "note": "숙소 직원이나 현지인에게 급하게 도움을 구할 때 씁니다."
+  },
+  {
+    "id": "emergency-13",
+    "situationId": "emergency",
+    "speaker": "them",
+    "japanese": "こちらの薬は空腹時に飲まないでください。",
+    "furigana": "こちらのくすりはくうふくじにのまないでください。",
+    "korean": "이 약은 빈속에 드시지 마세요.",
+    "note": "약 복용 주의사항을 들을 때 사용하는 표현입니다."
+  },
+  {
+    "id": "emergency-14",
+    "situationId": "emergency",
+    "speaker": "me",
+    "japanese": "駅の忘れ物センターはどこですか？",
+    "furigana": "えきのわすれものせんたーはどこですか？",
+    "korean": "역 분실물 센터가 어디인가요?",
+    "note": "기차나 지하철에서 물건을 두고 내렸을 때 묻는 표현입니다."
+  },
+  {
+    "id": "emergency-15",
+    "situationId": "emergency",
+    "speaker": "them",
+    "japanese": "身分証明書を見せていただけますか？",
+    "furigana": "みぶんしょうめいしょをみせていただけますか？",
+    "korean": "신분증을 보여주시겠습니까?",
+    "note": "신고 접수 시 본인 확인을 위해 경찰이 요청하는 말입니다."
+  }
+]
